@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Purnagya08/Consistency/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Purnagya08/Consistency/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Purnagya08/Consistency/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/Purnagya08/Consistency/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/Purnagya08/Consistency/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Purnagya08/Consistency/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Purnagya08/Consistency/tree/master/0058-length-of-last-word) |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Purnagya08/Consistency/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/Purnagya08/Consistency/tree/master/0053-maximum-subarray) |
 | [0115-distinct-subsequences](https://github.com/Purnagya08/Consistency/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Purnagya08/Consistency/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Purnagya08/Consistency/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/Purnagya08/Consistency/tree/master/0022-generate-parentheses) |
 | [0856-score-of-parentheses](https://github.com/Purnagya08/Consistency/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Purnagya08/Consistency/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Purnagya08/Consistency/tree/master/1021-remove-outermost-parentheses) |
@@ -353,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Purnagya08/Consistency/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/Purnagya08/Consistency/tree/master/0078-subsets) |
 ## Euclidean Algorithm
 |  |
