@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Purnagya08/Consistency/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/Purnagya08/Consistency/tree/master/0048-rotate-image) |
 | [0231-power-of-two](https://github.com/Purnagya08/Consistency/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Purnagya08/Consistency/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Purnagya08/Consistency/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/Purnagya08/Consistency/tree/master/0412-fizz-buzz) |
 | [0598-range-addition-ii](https://github.com/Purnagya08/Consistency/tree/master/0598-range-addition-ii) |
@@ -378,4 +379,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Purnagya08/Consistency/tree/master/0053-maximum-subarray) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Purnagya08/Consistency/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
